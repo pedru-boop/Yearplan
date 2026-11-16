@@ -171,7 +171,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_train-license-chiangrai.jpg",
+    "file": "archive/2026-11_train-license-chiangrai.jpg",
     "title": "โครงการขอรับเพื่อสอบใบอนุญาต · สาขาเชียงราย",
     "kind": "training",
     "train": "license",
@@ -182,7 +182,8 @@
       "2026-11-08"
     ],
     "note": "อบรม+สอบ 14 พ.ย. 69 · รับ 25 คน · ค่าธรรมเนียม 500 บาท",
-    "match": []
+    "match": [],
+    "archived": true
   },
   {
     "file": "2026-11_train-renew-1-3_u1014.jpg",
@@ -253,7 +254,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_train-ic-plain.jpg",
+    "file": "archive/2026-11_train-ic-plain.jpg",
     "title": "อบรมสอบ IC Plain",
     "kind": "training",
     "train": "other",
@@ -263,7 +264,8 @@
       "2026-10-29"
     ],
     "note": "7-11 พ.ย. 69 · Online Webex · 1,200 บาท",
-    "match": []
+    "match": [],
+    "archived": true
   },
   {
     "file": "2026-11_train-monthly.jpg",
