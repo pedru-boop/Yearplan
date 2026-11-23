@@ -477,7 +477,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_exam-3-computer.jpg",
+    "file": "archive/2026-11_exam-3-computer.jpg",
     "title": "สอบส่วนภูมิภาค ระบบคอมพิวเตอร์ · พ.ย. 69",
     "kind": "exam",
     "venue": "computer",
@@ -522,7 +522,8 @@
           "7 จังหวัด": "เชียงใหม่ ขอนแก่น นครราชสีมา อุบลราชธานี อุดรธานี สงขลา ชลบุรี"
         }
       }
-    ]
+    ],
+    "archived": true
   },
   {
     "file": "2026-12_exam-4-computer.jpg",
