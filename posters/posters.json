@@ -136,7 +136,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_train-license-new_u1014.jpg",
+    "file": "archive/2026-11_train-license-new_u1014.jpg",
     "title": "อบรมขอรับใบอนุญาตตัวแทน · พ.ย. 69",
     "kind": "training",
     "train": "license",
@@ -150,7 +150,8 @@
       "2026-11-22"
     ],
     "note": "Online 6 / 15 / 20 / 29 พ.ย. · โครงการขอรับเพื่อสอบ 7 / 14 / 19 / 28 พ.ย.",
-    "match": []
+    "match": [],
+    "archived": true
   },
   {
     "file": "archive/2026-11_train-license-new.jpg",
@@ -186,7 +187,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_train-renew-1-3_u1014.jpg",
+    "file": "archive/2026-11_train-renew-1-3_u1014.jpg",
     "title": "อบรมต่ออายุใบอนุญาต ครั้งที่ 1-3 · พ.ย. 69",
     "kind": "training",
     "train": "license",
@@ -202,7 +203,8 @@
       "2026-11-22"
     ],
     "note": "ครั้งที่ 1: 5 / 15 / 29 พ.ย. · ครั้งที่ 2: 8 / 19 พ.ย. · ครั้งที่ 3: 3 / 22 พ.ย.",
-    "match": []
+    "match": [],
+    "archived": true
   },
   {
     "file": "archive/2026-11_train-renew-1-3.jpg",
@@ -224,7 +226,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_train-renew-4_u1014.jpg",
+    "file": "archive/2026-11_train-renew-4_u1014.jpg",
     "title": "อบรมต่ออายุใบอนุญาต ครั้งที่ 4 เป็นต้นไป · พ.ย. 69",
     "kind": "training",
     "train": "license",
@@ -235,7 +237,8 @@
       "2026-11-15"
     ],
     "note": "Online 4-6 พ.ย. เต็มแล้ว · สนญ. 23-27 พ.ย. (200 ที่) ปิดรับ 15 พ.ย.",
-    "match": []
+    "match": [],
+    "archived": true
   },
   {
     "file": "archive/2026-11_train-renew-4.jpg",
@@ -268,7 +271,7 @@
     "archived": true
   },
   {
-    "file": "2026-11_train-monthly.jpg",
+    "file": "archive/2026-11_train-monthly.jpg",
     "title": "หลักสูตรฝึกอบรมตัวแทน · พ.ย. 69",
     "kind": "training",
     "train": "other",
@@ -291,7 +294,8 @@
       "2026-11-25"
     ],
     "note": "OA · S-App · 1Day 1App · BPK · BSS · PD · DSS · CI · Happy Life & Health",
-    "match": []
+    "match": [],
+    "archived": true
   },
   {
     "file": "2026-12_exam-0-overview.jpg",
