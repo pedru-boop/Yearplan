@@ -1,6 +1,6 @@
 [
   {
-    "file": "2026-11_kickoff.jpg",
+    "file": "archive/2026-11_kickoff.jpg",
     "title": "Road to Kick Off 2027",
     "start": "2026-08-28",
     "end": "2026-11-30",
@@ -9,10 +9,11 @@
       "Kick Off",
       "kickoff",
       "คิกออฟ"
-    ]
+    ],
+    "archived": true
   },
   {
-    "file": "2026-11_regional.jpg",
+    "file": "archive/2026-11_regional.jpg",
     "title": "Regional Year Plan 2027",
     "start": "2026-08-28",
     "end": "2026-11-30",
@@ -20,10 +21,11 @@
     "match": [
       "Regional",
       "รีเจียน"
-    ]
+    ],
+    "archived": true
   },
   {
-    "file": "2026-11_beijing-trip.jpg",
+    "file": "archive/2026-11_beijing-trip.jpg",
     "title": "BLA Go Together · Go to Beijing",
     "start": "2026-08-28",
     "end": "2026-11-30",
@@ -31,7 +33,8 @@
     "match": [
       "Road to Beijing",
       "ปักกิ่ง"
-    ]
+    ],
+    "archived": true
   },
   {
     "file": "archive/2026-10_beijing-iphone.jpg",
@@ -708,7 +711,7 @@
     "match": []
   },
   {
-    "file": "2026-12_train-renew-4.jpg",
+    "file": "archive/2026-12_train-renew-4.jpg",
     "title": "อบรมต่ออายุใบอนุญาต ครั้งที่ 4 เป็นต้นไป · ธ.ค. 69",
     "kind": "training",
     "train": "license",
@@ -719,6 +722,7 @@
       "2026-11-23"
     ],
     "note": "Online 2 ธ.ค. (วิชา 4.3) / 3 ธ.ค. (4.4) / 4 ธ.ค. (4.5) · ปิดรับ 23 พ.ย. · เปิดรับ 2 พ.ย. 69 เวลา 09.00 น.",
-    "match": []
+    "match": [],
+    "archived": true
   }
 ]
